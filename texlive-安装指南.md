@@ -27,7 +27,7 @@ $ cd /mnt
 $ sudo ./install-tl --gui=perltk
 ```
 * **将create symlinks in system directories后面的选项设置为Yes**，如下图所示，点击顺序：青－》红－》蓝－》黄。等待安装结束即可。
-![安装示意](./images/texlive-install.png)
+![安装示意](https://raw.githubusercontent.com/wiki/OnceMore2020/SJTUThesis/images/texlive-install.png)
 
 ## Mac平台
 OS X 上推荐安装[MacTeX](https://tug.org/mactex/aboutmactex.html)安装，可直接下载`*.pkg`文件安装:
