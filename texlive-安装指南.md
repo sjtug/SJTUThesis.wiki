@@ -6,13 +6,11 @@
 
 [texlive2016-20160523.iso](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/texlive2016-20160523.iso)
 
-葡萄上有2015版的iso，百度也可以找到百度网盘的版本，官网的网络安装包速度较慢，不推荐。
-
-## Windows平台
+## Windows
 
 使用虚拟光驱挂载安装镜像，进入驱动器目录双击运行`tl-install-windows.bat`即可启动安装程序，按照提示完成安装即可。(Win8及以上系统自带虚拟光驱，双击iso文件即可挂载)
 
-## Linux平台
+## Linux
 
 流行的Linux发行版的包管理器均提供了texlive，可以直接进行安装。
 
@@ -31,15 +29,15 @@ $ sudo mount -t  iso9660 -o loop texlive*.iso /mnt/
 $ cd /mnt
 $ sudo ./install-tl --gui=perltk
 ```
-* **将create symlinks in system directories后面的选项设置为Yes**，如下图所示，点击顺序：青－》红－》蓝－》黄。等待安装结束即可。
-![安装示意](https://raw.githubusercontent.com/wiki/OnceMore2020/SJTUThesis/images/texlive-install.png)
+* **将create symlinks in system directories后面的选项设置为Yes**，然后开始安装
 
-## Mac平台
-OS X 上推荐安装[MacTeX](https://tug.org/mactex/aboutmactex.html)安装，可直接下载`*.pkg`文件安装:
+## MacOS
+
+MacOS 上推荐安装[MacTeX](https://tug.org/mactex/aboutmactex.html)安装，可直接下载`*.pkg`文件安装:
 
 [点击下载MacTex.pkg](http://mirrors.ustc.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg)
 
-也可以通过[homebrew cask](https://github.com/caskroom/homebrew-cask/blob/master/Casks/mactex.rb)安装:
+也可以通过 [homebrew cask](https://github.com/caskroom/homebrew-cask/blob/master/Casks/mactex.rb) 安装:
 
 * 安装homebrew:
 ```bash
