@@ -6,6 +6,8 @@
 
 ### [在线编译使用说明](https://github.com/weijianwen/SJTUThesis/wiki/%E5%9C%A8%E7%BA%BF%E7%BC%96%E8%AF%91%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
+## 相关问题与建议
+
 ### babun 相关问题
 
 - 设置默认路径使得打开 babun 即进入论文所在目录 - [#96 babun默认路径](https://github.com/weijianwen/SJTUThesis/issues/96)
