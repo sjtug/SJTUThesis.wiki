@@ -33,7 +33,7 @@ $ sudo ./install-tl --gui=perltk
 
 ## MacOS
 
-MacOS 上推荐安装[MacTeX](https://tug.org/mactex/aboutmactex.html)安装，可直接下载`*.pkg`文件安装:
+MacOS 上推荐安装[MacTeX](https://tug.org/mactex/aboutmactex.html)，可直接下载`*.pkg`文件安装:
 
 [点击下载MacTex.pkg](http://mirrors.ustc.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg)
 
