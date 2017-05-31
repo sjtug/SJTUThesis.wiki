@@ -19,4 +19,4 @@
 ### 本科毕业设计内封面替换简单方法
 
 - 首先使用官方的封面模板（“毕业设计内封面.docx”），修改并另存为pdf。
-- 将`sjtuthesis.cls`中`\% “绘制”SJTU中文标题页`下面的`\\cleardoublepage`之间的内容注释，改为includepdf{path-to-cover-pdf}，编译即可。
+- 将`sjtuthesis.cls`中`% “绘制”SJTU中文标题页`下面的`\cleardoublepage`之间的内容注释，改为includepdf{path-to-cover-pdf}，编译即可。
