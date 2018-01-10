@@ -4,7 +4,7 @@
 
 由于没有从 [交大镜像站](ftp://ftp.sjtu.edu.cn) 上找到 CTAN 镜像，推荐使用 [中科大镜像站](http://mirrors.ustc.edu.cn) 提供的安装包:
 
-[texlive2016-20160523.iso](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/texlive2016-20160523.iso)
+[texlive.iso](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/texlive.iso)
 
 ## Windows
 
