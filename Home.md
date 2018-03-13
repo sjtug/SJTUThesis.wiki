@@ -15,3 +15,4 @@
 ### 0.9
 
 - [SJTU毕设Latex模板windows配置](https://www.jianshu.com/p/4d2954af8b5e)
+- [使用sublime+texlive搭建中文tex集成环境](http://blog.sjtunix.cn/2017/11/21/%E4%BD%BF%E7%94%A8sublime-texlivee%E6%90%AD%E5%BB%BA%E4%B8%AD%E6%96%87tex%E9%9B%86%E6%88%90%E7%8E%AF%E5%A2%83/)
