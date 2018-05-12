@@ -2,9 +2,9 @@
 
 ## 安装镜像下载
 
-由于没有从 [交大镜像站](ftp://ftp.sjtu.edu.cn) 上找到 CTAN 镜像，推荐使用 [中科大镜像站](http://mirrors.ustc.edu.cn) 提供的安装包:
+TexLive镜像现在可以直接从[SJTUG镜像源](https://mirrors.sjtug.sjtu.edu.cn)下载：
 
-[texlive.iso](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/texlive.iso)
+[texlive.iso](http://mirrors.sjtug.sjtu.edu.cn/ctan/systems/texlive/Images/texlive.iso)
 
 ## Windows
 
@@ -51,7 +51,7 @@ $ brew tap caskroom/cask
 ```bash
 $ brew cask edit mactex
 ```
-替换第5行的url为[http://mirrors.ustc.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg](http://mirrors.ustc.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg)
+替换第5行的url为[http://mirrors.sjtug.sjtu.edu.cn/ctan/systems/mac/mactex/MacTeX.pkg](http://mirrors.sjtug.sjtu.edu.cn/ctan/systems/mac/mactex/MacTeX.pkg)
 * 开始安装:
 ```bash
 $ brew cask install mactex
