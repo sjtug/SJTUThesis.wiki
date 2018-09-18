@@ -8,8 +8,8 @@
 
 ## 社区相关贡献
 
-- [bubifengyun/SJTUThesis-Rmd](https://github.com/bubifengyun/SJTUThesis-Rmd)
-- [dyweb/SJTUThesis-Markdown](https://github.com/dyweb/SJTUThesis-Markdown)
+- [bubifengyun/SJTUThesis-Rmd](https://github.com/bubifengyun/SJTUThesis-Rmd) 上海交通大学学位论文 Bookdown 模板
+- [dyweb/SJTUThesis-Markdown](https://github.com/dyweb/SJTUThesis-Markdown) （实验性项目）上海交通大学学位论文 R Markdown (bookdown) 模板
 
 ## 社区相关文章
 
