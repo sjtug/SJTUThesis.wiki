@@ -6,6 +6,11 @@
 
 ## [常见问题与建议](https://github.com/sjtug/SJTUThesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E5%BB%BA%E8%AE%AE)
 
+## 社区相关贡献
+
+- [bubifengyun/SJTUThesis-Rmd](https://github.com/bubifengyun/SJTUThesis-Rmd)
+- [dyweb/SJTUThesis-Markdown](https://github.com/dyweb/SJTUThesis-Markdown)
+
 ## 社区相关文章
 
 ### 0.10
