@@ -1,4 +1,6 @@
-这里是 `SJTUThesis` 的辅助说明文档，主要用于 FAQ(Frequently Asked Question) 或者是其他一些对写论文有帮助的说明。
+这里是 `SJTUThesis` 的辅助说明文档，主要用于 FAQ(Frequently Asked Question) 或者是其他一些对写论文有帮助的说明。
+
+## [版本更新日志](https://github.com/sjtug/SJTUThesis/wiki/ChangeLog)
 
 ## 安装说明
 
