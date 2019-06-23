@@ -6,7 +6,7 @@ TeX/LaTeX 并不是单独的程序，现在的 TeX 系统都是复杂的软件�
 ----------------|-------|-------|-------
 TeX Live        |  yes  |  yes  |  yes
 MacTeX          |       |  yes  |
-MikTeX          |  yes  |  yes  |  yes
+MiKTeX          |  yes  |  yes  |  yes
 CTeX 套装       |       |       |  yes
 
 [TeX Live](https://www.tug.org/texlive/) 是由 [TUG](https://www.tug.org/) (TeX User Group，TeX 用户组) 发布的一个发行版；
@@ -14,9 +14,11 @@ TeX Live 可以在类 Unix/Linux、macOS 和 Windows 等不同的操作系统平
 
 [MacTeX](https://www.tug.org/mactex/) 则是 TeX Live 在 macOS 下的一个独立的发行版，除 TeX Live 之外还包含一些 Mac 专有的文档和程序。
 
-[CTeX 套装](http://www.ctex.org/CTeX) 是由中国科学院的吴凌云制作并维护的一个面向中文用户的 Windows 系统下的发行版；这个发行版事实上是对另一个发行版 MikTeX 的再包装。CTeX 套装自 2012 后再无更新，已不能适应当前 TeX 中文技术的发展，故不推荐使用 CTeX 套装。
+[MiKTeX](https://miktex.org/) 是由 Christian Schenk 开发的一个 Windows 系统下的发行版，目前也支持 Linux 和 macOS。MiKTeX 的优点是可以在编译时根据需要自动安装宏包。
 
-本模板 **推荐使用 TeX Live/MacTeX 的最新版。** 所有文件可以从 [SJTUG 镜像源](https://mirrors.sjtug.sjtu.edu.cn) 获取。
+[CTeX 套装](http://www.ctex.org/CTeX) 是由中国科学院的吴凌云制作并维护的一个面向中文用户的 Windows 系统下的发行版；这个发行版事实上是对另一个发行版 MiKTeX 的再包装。CTeX 套装自 2012 后再无更新，已不能适应当前 TeX 中文技术的发展，故不推荐使用 CTeX 套装。
+
+本模板 **推荐使用 TeX Live/MacTeX 或 MiKTeX 的最新版。** 所有文件可以从 [SJTUG 镜像源](https://mirrors.sjtug.sjtu.edu.cn) 获取。
 
 ### 安装 TeX Live
 
@@ -132,4 +134,11 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
   </ul>
   <p>注：使用图形界面方式时同样推荐先将源设置为国内镜像。</p>
 </details>
-  
+
+### 安装 MiKTeX
+
+MiKTeX 的安装过程十分简单，可以根据以下官方教程进行安装：
+
+* [在 Windows 上安装](https://miktex.org/howto/install-miktex)：[下载地址](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/win32/miktex/setup/windows-x64/)
+* [在 macOS 上安装](https://miktex.org/howto/install-miktex-mac)：[下载地址](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/win32/miktex/setup/darwin-x86_64/)
+* [在 Linux 上安装](https://miktex.org/howto/install-miktex-unx)
