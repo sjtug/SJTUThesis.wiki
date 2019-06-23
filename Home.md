@@ -1,12 +1,16 @@
 这里是 `SJTUThesis` 的辅助说明文档，主要用于 FAQ(Frequently Asked Question) 或者是其他一些对写论文有帮助的说明。
 
-## [版本更新日志](https://github.com/sjtug/SJTUThesis/wiki/ChangeLog)
+## [[TeX 发行版及其安装|TeX 发行版及其安装]]
 
-## 安装说明
+## 使用说明
 
-### [本地安装使用说明](https://github.com/weijianwen/SJTUThesis/wiki/%E6%9C%AC%E5%9C%B0%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+### [[本地使用说明|本地使用说明]]
 
-## [常见问题与建议](https://github.com/sjtug/SJTUThesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E5%BB%BA%E8%AE%AE)
+### [[在线使用说明|在线使用说明]]
+
+## [[常见问题与建议|常见问题与建议]]
+
+## [[版本更新日志|ChangeLog]]
 
 ## 社区相关贡献
 

@@ -20,9 +20,9 @@ TeX Live 可以在类 Unix/Linux、macOS 和 Windows 等不同的操作系统平
 
 本模板 **推荐使用 TeX Live/MacTeX 或 MiKTeX 的最新版。** 所有文件可以从 [SJTUG 镜像源](https://mirrors.sjtug.sjtu.edu.cn) 获取。
 
-### 安装 TeX Live
+## 安装 TeX Live
 
-#### 在线安装
+### 在线安装
 
 安装文件下载：
 
@@ -79,7 +79,7 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
 
 下载完成后挂载镜像，进入镜像目录。Windows 系统双击运行文件 `tl-install-windows.bat` 启动安装程序；Linux 系统运行文件 `tl-install` 启动安装程序。安装过程与在线安装基本一致。
 
-### 安装 MacTeX
+## 安装 MacTeX
 
 安装文件下载：[`MacTeX.pkg`](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/mac/mactex/MacTeX.pkg)
 
@@ -96,7 +96,7 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
   </ul>
 </details>
 
-### 安装或更新宏包
+## 安装或更新宏包
 
 当某些宏包没有在发行版中预装或者需要更新的时候，需要用户自行安装或更新。现代的 TeX 发行版都会提供包管理器帮助我们完成这项工作。
 
@@ -135,7 +135,7 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
   <p>注：使用图形界面方式时同样推荐先将源设置为国内镜像。</p>
 </details>
 
-### 安装 MiKTeX
+## 安装 MiKTeX
 
 MiKTeX 的安装过程十分简单，可以根据以下官方教程进行安装：
 
