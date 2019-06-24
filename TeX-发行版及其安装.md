@@ -66,7 +66,7 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
       <p>之后使用 <code>-gui</code> 选项即可启动图形界面：</p>
       <pre>sudo ./install-tl -gui=perltk</pre>
       <p align="center">
-        <img src="https://ghou.me/img/body/install-tex-live-on-linux/2.png" width="92%" />
+        <img src="https://stone-zeng.github.io/images/install-texlive-ubuntu-gui.png" width="92%" />
       </p>
       <p><strong>推荐将“创建指向系统目录的符号链接”选项设置为“是”</strong></p>
     </li>
