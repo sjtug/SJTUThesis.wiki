@@ -24,6 +24,7 @@
 ### 0.10
 
 - [Tex 写（中文）毕业论文全攻略](http://frankchen.xyz/2018/02/08/Writing-Graduation-Thesis-in-Tex/)
+- [使用latex来生成毕业论文的一点点经验](https://jiayiliu.me/post/latex-graduation-thesis/)
 
 ### 0.9
 
