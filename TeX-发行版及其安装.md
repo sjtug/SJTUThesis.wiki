@@ -142,3 +142,7 @@ MiKTeX 的安装过程十分简单，可以根据以下官方教程进行安装�
 * [在 Windows 上安装](https://miktex.org/howto/install-miktex)：[下载地址](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/win32/miktex/setup/windows-x64/)
 * [在 macOS 上安装](https://miktex.org/howto/install-miktex-mac)：[下载地址](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/win32/miktex/setup/darwin-x86_64/)
 * [在 Linux 上安装](https://miktex.org/howto/install-miktex-unx)
+
+安装完成后建议立即手动更新。
+
+自动构建工具 [`latexmk`](http://personal.psu.edu/jcc8//software/latexmk-jcc/) 依赖于 [`perl`](https://www.perl.org/)，MiKTeX 用户如需使用 `latexmk` 请自行安装 `perl` 解释器。
