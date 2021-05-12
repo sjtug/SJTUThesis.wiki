@@ -89,9 +89,9 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
   <ul>
     <li>
       <p><a href="https://brew.sh/">Homebrew</a> 用户也可以通过 <a href="https://github.com/Homebrew/homebrew-cask">Homebrew-Cask</a> 安装:</p>
-      <pre>brew cask install mactex</pre>
+      <pre>brew install --cask mactex</pre>
       <p>如果只想安装 TeX Live 而不安装 MacTeX 附带的 GUI 软件，可执行：</p>
-      <pre>brew cask install mactex-no-gui</pre>
+      <pre>brew install --cask mactex-no-gui</pre>
     </li>
   </ul>
 </details>
