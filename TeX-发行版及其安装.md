@@ -66,7 +66,7 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
       <p>之后使用 <code>-gui</code> 选项即可启动图形界面：</p>
       <pre>sudo ./install-tl -gui=perltk</pre>
       <p align="center">
-        <img src="https://stone-zeng.github.io/images/install-texlive-ubuntu-gui.png" width="92%" />
+        <img src="https://github.com/stone-zeng/stone-zeng.github.io/blob/51e50b779151894b68d3e590aaf43ac197fbcbf0/images/install-texlive-ubuntu/texlive-gui.png?raw=true" width="92%" />
       </p>
       <p><strong>推荐将“创建指向系统目录的符号链接”选项设置为“是”</strong></p>
     </li>
