@@ -62,14 +62,14 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
       <pre>sudo ./install-tl -repository https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/texlive/tlnet</pre>
     </li>
     <li>
-      <p>更方便的方式则是在图形界面下进行安装；<code>install-tl</code> 是 Perl 脚本，启动图形界面需要系统安装 Perl 图形界面库 <code>perl-tk</code>，以 Ubuntu 为例：</p>
-      <pre>sudo apt-get install perl-tk</pre>
+      <p>更方便的方式则是在图形界面下进行安装；<code>install-tl</code> 是 Perl 脚本，启动图形界面需要系统安装 Perl 图形界面库 <code>perl-tk</code> 和 <code>wish</code>，以 Ubuntu 为例：</p>
+      <pre>sudo apt-get install perl-tk wish</pre>
       <p>之后使用 <code>-gui</code> 选项即可启动图形界面：</p>
-      <pre>sudo ./install-tl -gui=perltk</pre>
+      <pre>sudo ./install-tl --gui</pre>
       <p align="center">
-        <img src="https://github.com/stone-zeng/stone-zeng.github.io/blob/51e50b779151894b68d3e590aaf43ac197fbcbf0/images/install-texlive-ubuntu/texlive-gui.png?raw=true" width="92%" />
+        <img src="https://github.com/user-attachments/assets/f2c7190d-f04e-4704-aa3b-10b676cd056e" width="60%" />
       </p>
-      <p><strong>推荐将“创建指向系统目录的符号链接”选项设置为“是”</strong></p>
+      <p><strong>推荐将“创建指向系统目录的符号链接”(Create symlinks in standard directories)选项设置为“是”</strong></p>
     </li>
   </ul>
 </details>
