@@ -73,7 +73,7 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
   </ul>
 </details>
 
-#### 离线安装
+### 离线安装
 
 安装镜像下载：[`texlive.iso`](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/texlive/Images/texlive.iso)
 
@@ -143,6 +143,6 @@ MiKTeX 的安装过程十分简单，可以根据以下官方教程进行安装�
 * [在 macOS 上安装](https://miktex.org/howto/install-miktex-mac)：[下载地址](https://mirrors.sjtug.sjtu.edu.cn/ctan/systems/win32/miktex/setup/darwin-x86_64/)
 * [在 Linux 上安装](https://miktex.org/howto/install-miktex-unx)
 
-安装完成后建议立即手动更新。
+安装完成后建议立即更新宏包：与上一节的 TeX Live 或 MacTeX 更新方式不同的是，MiKTeX 用户需要在 MiKTeX Console 图形界面左侧的“更新”选项卡中进行更新，建议更新前将源设置为国内镜像，校内用户可使用 SJTUG 镜像源：`https://mirrors.sjtug.sjtu.edu.cn`。
 
 自动构建工具 [`latexmk`](http://personal.psu.edu/jcc8//software/latexmk-jcc/) 依赖于 [`perl`](https://www.perl.org/)，MiKTeX 用户如需使用 `latexmk` 请自行安装 `perl` 解释器。
