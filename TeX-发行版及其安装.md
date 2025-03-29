@@ -118,7 +118,7 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
   <summary>图形界面</summary>
   <ul>
     <li>
-      <p>Windows 上 TeX Live 安装时会在开始菜单创建 TLShell TeX Live Manager 快捷方式，打开后载入软件仓库，你可能需要先更新 tlmgr（Update tlmgr），重启程序后选择 Updatable，然后选中要安装（更新）的宏包，如果你要全部更新点 Mark all displayed，点更新按钮（Install marked）即可；</p>
+      <p>Windows 上 TeX Live 安装时会在开始菜单创建 TLShell TeX Live Manager 快捷方式，打开后载入软件仓库，你可能需要先更新 tlmgr（Update tlmgr），重启程序，然后选中要安装（更新）的宏包，如果你要全部安装（更新）点 Mark all displayed，点安装/更新按钮（Install/Update marked）即可；</p>
       <p align="center">
         <img src="https://github.com/user-attachments/assets/363f0974-db0e-444f-aafb-62f0be5974ed" width="76%" />
       </p>
