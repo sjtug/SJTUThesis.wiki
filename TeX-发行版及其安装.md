@@ -35,16 +35,17 @@ Unix/Linux: [`install-tl-unx.tar.gz`](https://mirrors.sjtug.sjtu.edu.cn/ctan/sys
   <p>以管理员权限运行文件 <code>install-tl-windows.exe</code> 进行安装，推荐安装时关闭杀毒软件。</p>
   <ul>
     <li>
-      <p>一般以完整安装为宜，选择“Simple install (big)” 即可；</p>
-      <p align="center">
-        <img src="https://user-images.githubusercontent.com/15205102/44100353-7bf87df8-a017-11e8-9822-5cdea98e32cb.png" width="53%" />
+      <p>选择“Install”选项；</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/135f8c70-1ecb-458a-8269-dfdf3696b383" width="50%" />
+        </p>
       </p>
     </li>
     <li>
-      <p>勾选“Change default repository”，并选择国内镜像源；校内用户推荐选择 SJTUG 镜像源，可以节省大量的下载时间。</p>
+      <p>点击展开“Specific mirror...”，并选择国内镜像源；校内用户推荐选择 SJTUG 镜像源，可以节省大量的下载时间。</p>
       <p align="center">
-        <img src="https://user-images.githubusercontent.com/15205102/44100416-a3d88070-a017-11e8-9b86-ea67882cd5f8.png" width="92%" /><br />
-        <img src="https://user-images.githubusercontent.com/15205102/44100445-b547c28a-a017-11e8-91a5-a8baf6739e78.png" width="92%" />
+        <img src="https://github.com/user-attachments/assets/56a53656-f76c-44aa-841f-5d2922aaf397" width="50%" /><br />
+        <img src="https://github.com/user-attachments/assets/0bf37bc9-7b3f-4a85-bec7-df4c559b4f4c" width="60%" />
       </p>
     </li>
   </ul>
@@ -110,8 +111,6 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
   <pre>tlmgr update --self</pre>
   <p>更新所有宏包：</p>
   <pre>tlmgr update --all</pre>
-  <p>安装 <code>biblatex-gb7714-2015</code> 宏包：</p>
-  <pre>tlmgr install biblatex-gb7714-2015</pre>
   <p>注：根据安装方式的不同，执行以上命令可能需要 管理员/root 权限。</p>
 </details>
 
@@ -119,9 +118,9 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
   <summary>图形界面</summary>
   <ul>
     <li>
-      <p>Windows 上 TeX Live 安装时会在开始菜单创建 TeX Live Manager 快捷方式，打开后载入软件仓库，选中要安装（更新）的宏包，点安装（更新）按钮即可；</p>
+      <p>Windows 上 TeX Live 安装时会在开始菜单创建 TLShell TeX Live Manager 快捷方式，打开后载入软件仓库，你可能需要先更新 tlmgr（Update tlmgr），重启程序后选择 Updatable，然后选中要安装（更新）的宏包，如果你要全部更新点 Mark all displayed，点更新按钮（Install marked）即可；</p>
       <p align="center">
-        <img src="https://pic2.zhimg.com/80/2121e720a0b894b64bd1c10421606de7_hd.jpg" width="76%" />
+        <img src="https://github.com/user-attachments/assets/363f0974-db0e-444f-aafb-62f0be5974ed" width="76%" />
       </p>
     </li>
     <li>
@@ -132,7 +131,7 @@ TeX Live 的包管理器叫 TeX Live Manager，有命令行和图形界面两种
       <p>macOS 上的 MacTeX 是基于 TeX Live 的，所以也可以类似地使用 TeX Live Manager；不过 MacTeX 附带一个更好看的图形界面叫 TeX Live Utility，使用方法也是类似的。</p>
     </li>
   </ul>
-  <p>注：使用图形界面方式时同样推荐先将源设置为国内镜像。</p>
+  <p>注：使用图形界面方式时同样推荐先将源设置为国内镜像，在“选项”-“Repositories”进行设置。</p>
 </details>
 
 MiKTeX 的宏包更新方式参见下一节。
